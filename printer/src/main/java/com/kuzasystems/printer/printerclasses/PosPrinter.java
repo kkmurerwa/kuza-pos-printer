@@ -395,7 +395,7 @@ public class PosPrinter {
                         lineTextFormat.setAli(1);
                         lineTextFormat.setStyle(0);
                         lineTextFormat.setTextSize(30);
-                        NB55Service.printText("- - - - - - - - - - - - - - - - - - - -", textFormat);
+                        NB55Service.printText("- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -", lineTextFormat);
                     } else if (myEntry.getType().equals("QR_CODE")) { //is qr code working.
                         NB55Service.printQrCode(myEntry.getEntry(), 360, 360, 1);
                     }else if (myEntry.getType().equals("IMAGE")) { //Print Image
@@ -881,6 +881,7 @@ public class PosPrinter {
             public void onConnectPaySDK() {
                 try {
                     cs50CPrinter = mPosPayKernel.mPrintOpt;
+                    cs50CPrinter.PrnInit();
                     cs50CPrinter.PrnSetGray(1);
                     printEntries();
                 } catch (Exception e) {

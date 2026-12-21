@@ -79,7 +79,7 @@ public class MainActivity extends AppCompatActivity {
     }
     public void universalPrinter(){
         String line;
-        line="- - - - - - - - - - - - - - - - - - - - - -";
+        line="";
         List<PosPrinter.PosPrinterEntry> entries = new ArrayList<>();
         entries.add(new PosPrinter.PosPrinterEntry("MTN SACCO",true, "CENTER","STRING"));
         entries.add(new PosPrinter.PosPrinterEntry("**** REPRINTED ****",true, "CENTER","STRING"));
